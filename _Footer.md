@@ -1,3 +1,3 @@
-[Extra Resources](Extra%20Resources) | [Class Dictionary](Terms.md)
+[Extra Resources](Extra%20Resources) | [Class Dictionary](Terms)
 
 Want help? Visit [office hours]() or post in the [Help Desk](https://github.com/albertkun/21S-ASIAAM-191A/discussions/categories/help-desk)
