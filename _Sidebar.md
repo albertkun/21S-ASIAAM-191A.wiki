@@ -10,7 +10,7 @@
 <details>
   <summary><strong>Week 1</strong></summary>
 
-  - Lecture
+  - [Lecture](week1/Week1)
   - Assignments
     - Thinking Cap #1
     - Pre-Lab #1
