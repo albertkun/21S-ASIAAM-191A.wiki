@@ -1,12 +1,7 @@
 
 [Course Home](./)
-
-[Office Hours](./Privacy-policy)
-
-
 <details>
   <summary><strong>Week 1</strong></summary>
-
   - Lecture
   - Assignments
     - Thinking Cap #1
