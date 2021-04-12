@@ -4,7 +4,8 @@
   <summary><strong>Home</strong></summary>
 
   - [Home](./)
-  - [Office Hours](https://github.com/albertkun/21S-ASIAAM-191A#office-hours)
+  - [Syllabus](Syllabus)
+  - [Office Hours](Syllabus#office-hours)
 </details>
 <details>
   <summary><strong>Week 1</strong></summary>
