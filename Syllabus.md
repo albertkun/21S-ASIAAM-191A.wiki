@@ -24,7 +24,7 @@ Albert Kochaphum (albertkun@oarc.ucla.edu)
 [Static Syllabus in PDF form](AAS-191A-SP21_Syllabus_2021.pdf)
 #### Please note: This syllabus is subject to change.
 
-[<img src=".\media\syllabus1.png"/>](https://www.hatecrimemap.com)
+![](syllabus1.png)
 
 (Lam, C., Kochaphum, A., UCLA [HateCrimeMap](https://www.hatecrimemap.com), 2020)
 
