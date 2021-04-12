@@ -1,10 +1,4 @@
 
-<style>
-summary{
-    cursor:pointer;
-}
-</style>
-
 [Course Home](./)
 
 [Office Hours](./Privacy-policy)
