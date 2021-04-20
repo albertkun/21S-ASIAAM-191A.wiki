@@ -20,8 +20,7 @@ Unless specified otherwise, all assignments are **due at the beginning of class*
 - #### [**Pre-lab #1**](./Materials/1_pre_lab_1.md)
 
 ### Due  Monday 4/5 at 12am PST:
-- #### **"Thinking Cap" post**
-[GitHub discussion board](https://github.com/albertkun/21S-ASIAAM-191A/discussions).
+- #### [**"Thinking Cap" post**](https://github.com/albertkun/21S-ASIAAM-191A/discussions).
 
 See [how to submit thinking caps, part 1](../Guides/thinking_caps).
 
