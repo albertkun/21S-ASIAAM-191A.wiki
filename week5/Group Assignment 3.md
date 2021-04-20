@@ -1,7 +1,7 @@
 # Survey
 ## Due Thursday 4/29
 
-Design a survey that will address the missing gap of community voices for your project.
+Design a survey that will focus on the community voices for your project.
 
 You may also revise your memo.
 
