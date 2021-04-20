@@ -47,7 +47,7 @@
     - [Group Assignment #2](Group-Assignment-2)
     - [Pre-Lab #3](Pre-Lab-#4)
   - Extra Credit
-    - [Extra Credit #1](Extra-Credit-#1)
+    - [Extra Credit #1](Extra-Credit-1)
 </details>
 <details>
   <summary><strong>Week 5</strong></summary>
