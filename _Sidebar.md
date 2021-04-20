@@ -12,7 +12,7 @@
 
   - [Lecture](week1/Week1)
   - Assignments
-    - Thinking Cap #1
+    - [Thinking Cap #1]()
     - Pre-Lab #1
     - Lab #1
     - Group #1
@@ -39,4 +39,13 @@
     - Group #1
   - Reading
 </details>
+<details>
+  <summary><strong>Week 4</strong></summary>
 
+  - Lecture
+  - Assignments
+    - Thinking Cap #1
+    - Lab #1
+    - Group #1
+  - Reading
+</details>
