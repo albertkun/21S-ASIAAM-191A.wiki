@@ -44,7 +44,7 @@
 
   - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](./week4/w4_Assignments)
-    - Thinking Cap #1
+    - [Group Assignment #2](week3/group_assigment_2.md)
     - Lab #1
     - Group #1
   - Reading
