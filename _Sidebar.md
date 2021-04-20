@@ -44,7 +44,7 @@
 
   - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](./week4/w4_Assignments)
-    - [Group Assignment #2](week3/group_assigment_2.md)
+    - [Group Assignment #2](week3/group_assigment_2)
     - Lab #1
     - Group #1
   - Reading
