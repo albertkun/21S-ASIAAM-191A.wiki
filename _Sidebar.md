@@ -10,7 +10,9 @@
 <details>
   <summary><strong>Week 1</strong></summary>
 
-  - [Lecture](week1/Week1)
+  - Materials
+    - [Lecture]()
+    - [Lab]()
   - Assignments
     - Pre-Lab #1
 </details>
@@ -18,11 +20,11 @@
   <summary><strong>Week 2</strong></summary>
 
   - Materials
-    - [Lecture](./week2/Materials/AA191_S_W2_Lecture_2.pdf)
-    - [Lab Slides](./week2/Materials/AA191_S_W2_Lab_2.pdf)
+    - [Lecture](./materials/AA191_S_W2_Lecture_2.pdf)
+    - [Lab Slides](./materials/AA191_S_W2_Lab_2.pdf)
     - [Lab](Lab-2)
   - Assignments
-    - Thinking Cap #2
+    - [Thinking Cap #2](https://github.com/albertkun/21S-ASIAAM-191A/discussions/47)
     - [Lab #2](Lab-Assignment-2)
     - [Group Assignment #1](Group-Assignment-1)
     - Reading
@@ -31,8 +33,8 @@
   <summary><strong>Week 3</strong></summary>
 
   - Materials
-    - [Lecture](./week3/Materials/AA191_S_W3_Lecture_3.pdf)
-    - [Lab Slides](./week3/Materials/AA191_S_W3_Lab_3.pdf)
+    - [Lecture](./materials/AA191_S_W3_Lecture_3.pdf)
+    - [Lab Slides](./materials/AA191_S_W3_Lab_3.pdf)
     - [Lab](Lab-3)
   - Assignments
     - Thinking Cap #2
@@ -44,7 +46,7 @@
   <summary><strong>Week 4</strong></summary>
 
   - Materials
-    - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
+    - [Lecture](./materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
     - [Group Assignment #2](Group-Assignment-2)
     - [Pre-Lab #4](Pre-Lab-4)
