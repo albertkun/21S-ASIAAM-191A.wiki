@@ -1,3 +1,5 @@
+# JavaScript FUNctions
+
 >### Objectives:
 > - Understand how JavaScript affects HTML and CSS
 > - Understand how JavaScript variable, function, methods work together 

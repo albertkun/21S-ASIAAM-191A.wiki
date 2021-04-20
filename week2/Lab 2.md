@@ -1,5 +1,4 @@
-# Lab 2: Hello World (of HTML, Javascript, CSS, and Leaflet mapping!)
-
+# Hello World (of HTML, Javascript, CSS, and Leaflet mapping!)
 
 ### Objectives:
  - Create a basic webpage 

@@ -20,7 +20,7 @@
   - Materials
     - [Lecture](./week2/Materials/AA191_S_W2_Lecture_2.pdf)
     - [Lab Slides](./week2/Materials/AA191_S_W2_Lab_2.pdf)
-    - [Lab](Hello-Leaflet)
+    - [Lab](Lab-1)
   - Assignments
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
@@ -33,7 +33,7 @@
   - Materials
     - [Lecture](./week3/Materials/AA191_S_W3_Lecture_3.pdf)
     - [Lab Slides](./week3/Materials/AA191_S_W3_Lab_3.pdf)
-    - [Lab](JavaScript-FUNctions)
+    - [Lab](Lab-2)
   - Assignments
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
