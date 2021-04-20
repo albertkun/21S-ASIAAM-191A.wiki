@@ -28,8 +28,8 @@
   <summary><strong>Week 3</strong></summary>
 
   - Materials
-    - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
-    - [Lab Slides](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
+    - [Lecture](./week4/Materials/AA191_S_W3_Lecture_3.pdf)
+    - [Lab Slides](./week4/Materials/AA191_S_W3_Lab_3.pdf)
     - [Lab](JavaScript-FUNctions)
   - Assignments
     - Thinking Cap #2
@@ -50,9 +50,10 @@
 <details>
   <summary><strong>Week 5</strong></summary>
 
-  - [Group Assignment #3](Group-Assignment-3)
-  - Reading
-    - [Hands on Data Viz Chapter 3](Week-4-Readings)
+  - Assignments
+    - [Group Assignment #3](Group-Assignment-3)
+    - Reading
+      - [Hands on Data Viz Chapter 3](Week-5-Readings)
   - Extra Credit
     - [Extra Thinking Cap #1](https://github.com/albertkun/21S-ASIAAM-191A/discussions/122)
 </details>

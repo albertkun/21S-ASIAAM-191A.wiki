@@ -1,3 +1,3 @@
 [Syllabus](Syllabus) | [Class Dictionary](Terms) | [Extra Resources](Extra%20Resources) 
 
-Want help? Visit [office hours](https://github.com/albertkun/21S-ASIAAM-191A#office-hours) or post in the [Help Desk](https://github.com/albertkun/21S-ASIAAM-191A/discussions/categories/help-desk)
+Need some help? Visit [office hours](https://github.com/albertkun/21S-ASIAAM-191A#office-hours) or post in the [Help Desk](https://github.com/albertkun/21S-ASIAAM-191A/discussions/categories/help-desk)
