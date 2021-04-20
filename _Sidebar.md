@@ -43,7 +43,7 @@
     - [Reading](https://onlinelibrary.wiley.com/doi/epdf/10.1002/j.1681-4835.2006.tb00163.x)
 </details>
 <details>
-  <summary><h3><strong>Week 4</strong></h3></summary>
+  <summary><strong>Week 4</strong></summary>
 
   - Materials
     - [Lecture](./materials/AA191_S_W4_Lecture_4.pdf)
