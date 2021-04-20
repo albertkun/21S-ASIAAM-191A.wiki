@@ -11,10 +11,10 @@
   <summary><strong>Week 1</strong></summary>
 
   - Materials
-    - [Lecture]()
-    - [Lab]()
+    - [Lecture](./materials/AA191_S_W1_Lecture_1.pdf)
+    - [Lab](https://github.com/albertkun/21S-ASIAAM-191A/tree/main/Week_1/Lab)
   - Assignments
-    - Pre-Lab #1
+    - [Pre-Lab #1](Pre-Lab-1.md)
 </details>
 <details>
   <summary><strong>Week 2</strong></summary>
