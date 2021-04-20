@@ -27,7 +27,7 @@
     - [Thinking Cap #2](https://github.com/albertkun/21S-ASIAAM-191A/discussions/47)
     - [Lab #2](Lab-Assignment-2)
     - [Group Assignment #1](Group-Assignment-1)
-    - Reading
+    - [Reading](https://github.com/albertkun/21S-ASIAAM-191A/blob/main/Week_1/Materials/3_An_Introduction_to_Critical_Cartography.pdf)
 </details>
 <details>
   <summary><strong>Week 3</strong></summary>
@@ -40,7 +40,7 @@
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
     - [Group Assignment #1](Group-Assignment-1)
-    - Reading
+    - [Reading](https://onlinelibrary.wiley.com/doi/epdf/10.1002/j.1681-4835.2006.tb00163.x)
 </details>
 <details>
   <summary><strong>Week 4</strong></summary>
