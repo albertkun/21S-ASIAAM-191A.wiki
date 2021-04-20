@@ -43,9 +43,17 @@
   <summary><strong>Week 4</strong></summary>
 
   - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
-  - [Assignments](./week4/w4_Assignments)
+  - [Assignments](Week 4 Assignments)
     - [Group Assignment #2](Group-Assignment-2)
-    - Lab #1
-    - Group #1
+    - [Pre-Lab #3](Pre-Lab-#4)
+  - Extra Credit
+    - [Extra Credit #1](Extra-Credit-#1)
+</details>
+<details>
+  <summary><strong>Week 5</strong></summary>
+
   - Reading
+    - [Hands on Data Viz Chapter 3](Week-4-Readings)
+  - Extra Credit
+    - [Extra Thinking Cap #1](https://github.com/albertkun/21S-ASIAAM-191A/discussions/122)
 </details>
