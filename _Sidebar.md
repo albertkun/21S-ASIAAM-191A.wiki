@@ -39,8 +39,9 @@
 </details>
 <details>
   <summary><strong>Week 4</strong></summary>
-  
-  - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
+
+  - Materials
+    - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
     - [Group Assignment #2](Group-Assignment-2)
     - [Pre-Lab #4](Pre-Lab-4)
