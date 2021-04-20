@@ -543,7 +543,7 @@ Now think about how empowering it was for you to be able to add data to the map 
 </html>
 ```
 
-`init.js`
+`js/init.js`
 ```js
 const map = L.map('map').setView([34.0709, -118.444], 5);
 
