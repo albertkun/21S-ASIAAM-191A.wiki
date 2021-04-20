@@ -12,11 +12,7 @@
 
   - [Lecture](week1/Week1)
   - Assignments
-    - [Thinking Cap #1]()
     - Pre-Lab #1
-    - Lab #1
-    - Group #1
-  - Reading
 </details>
 <details>
   <summary><strong>Week 2</strong></summary>
@@ -25,14 +21,16 @@
   - Assignments
     - Thinking Cap #2
     - Pre-Lab #2
-    - Lab #2
-    - Group #2
+    - Lab #1
   - Reading
 </details>
 <details>
   <summary><strong>Week 3</strong></summary>
 
-  - Lecture
+  - Materials
+    - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
+    - [Lab Slides](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
+    - [Lab](/week3/Lab/Javascript-FUNctions)
   - Assignments
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
@@ -41,7 +39,7 @@
 </details>
 <details>
   <summary><strong>Week 4</strong></summary>
-
+  
   - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
     - [Group Assignment #2](Group-Assignment-2)
