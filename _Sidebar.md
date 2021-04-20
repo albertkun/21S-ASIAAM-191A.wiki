@@ -34,9 +34,9 @@
 
   - Lecture
   - Assignments
-    - Thinking Cap #1
+    - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
-    - Group #1
+    - [Group Assignment #1](Group-Assignment-1)
   - Reading
 </details>
 <details>
