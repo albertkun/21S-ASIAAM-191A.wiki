@@ -30,7 +30,7 @@
   - Materials
     - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
     - [Lab Slides](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
-    - [Lab](/week3/Lab/Javascript-FUNctions)
+    - [Lab](week3/Lab/Javascript-FUNctions)
   - Assignments
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
