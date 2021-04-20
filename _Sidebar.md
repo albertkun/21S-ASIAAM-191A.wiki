@@ -45,13 +45,14 @@
   - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
     - [Group Assignment #2](Group-Assignment-2)
-    - [Pre-Lab #4](Pre-Lab-#4)
+    - [Pre-Lab #4](Pre-Lab-4)
   - Extra Credit
     - [Extra Credit #1](Extra-Credit-1)
 </details>
 <details>
   <summary><strong>Week 5</strong></summary>
 
+  - [Group Assignment #3](Group-Assignment-3)
   - Reading
     - [Hands on Data Viz Chapter 3](Week-4-Readings)
   - Extra Credit
