@@ -48,6 +48,7 @@
   - [Materials](/week4/week-4)
     - [Lecture](./materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
+    - [Lab Assignment #3](Group-Assignment-2)
     - [Group Assignment #2](Group-Assignment-2)
     - [Pre-Lab #4](Pre-Lab-4)
   - Extra Credit
