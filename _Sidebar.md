@@ -42,7 +42,7 @@
 <details>
   <summary><strong>Week 4</strong></summary>
 
-  - [Lecture](./Materials/AA191_S_W4_Lecture_4.pdf))
+  - [Lecture](./week4/Materials/AA191_S_W4_Lecture_4.pdf)
   - Assignments
     - Thinking Cap #1
     - Lab #1
