@@ -45,7 +45,7 @@
 <details>
   <summary style="border: 2px solid blueviolet;"><strong>Week 4</strong></summary>
 
-  - Materials
+  - [Materials](/week4/week-4)
     - [Lecture](./materials/AA191_S_W4_Lecture_4.pdf)
   - [Assignments](Week-4-Assignments)
     - [Group Assignment #2](Group-Assignment-2)
