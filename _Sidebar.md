@@ -17,25 +17,28 @@
 <details>
   <summary><strong>Week 2</strong></summary>
 
-  - Lecture
+  - Materials
+    - [Lecture](./week2/Materials/AA191_S_W2_Lecture_2.pdf)
+    - [Lab Slides](./week2/Materials/AA191_S_W2_Lab_2.pdf)
+    - [Lab](Hello-Leaflet)
   - Assignments
     - Thinking Cap #2
-    - Pre-Lab #2
-    - Lab #1
-  - Reading
+    - [Lab #2](Lab-Assignment-2)
+    - [Group Assignment #1](Group-Assignment-1)
+    - Reading
 </details>
 <details>
   <summary><strong>Week 3</strong></summary>
 
   - Materials
-    - [Lecture](./week4/Materials/AA191_S_W3_Lecture_3.pdf)
-    - [Lab Slides](./week4/Materials/AA191_S_W3_Lab_3.pdf)
+    - [Lecture](./week3/Materials/AA191_S_W3_Lecture_3.pdf)
+    - [Lab Slides](./week3/Materials/AA191_S_W3_Lab_3.pdf)
     - [Lab](JavaScript-FUNctions)
   - Assignments
     - Thinking Cap #2
     - [Lab #2](Lab-Assignment-2)
     - [Group Assignment #1](Group-Assignment-1)
-  - Reading
+    - Reading
 </details>
 <details>
   <summary><strong>Week 4</strong></summary>
@@ -53,8 +56,7 @@
 
   - Assignments
     - [Group Assignment #3](Group-Assignment-3)
-    - Reading
-      - [Hands on Data Viz Chapter 3](Week-5-Readings)
+    - [Reading](Week-5-Readings)
   - Extra Credit
     - [Extra Thinking Cap #1](https://github.com/albertkun/21S-ASIAAM-191A/discussions/122)
 </details>
