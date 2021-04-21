@@ -18,7 +18,7 @@ Recordings can now be found here: https://tinyurl.com/eb6pyw3k
 ### Visiting Voices: Carolanne Link
 ![./Materials/media/carolannelink.jpg](./materials/media/carolannelink.jpg)
 
-Carolanne Link is the Project Manager for the [UCLA Web Accessibility Initiative](https://dcp.ucla.edu/uwai/) and is a  disability advocate. Contact: [clink@oarc.ucla.edu](clink@oarc.ucla.edu)
+Carolanne Link is the Project Manager for the [UCLA Web Accessibility Initiative](https://dcp.ucla.edu/uwai/) and is a disability advocate. Contact: [clink@oarc.ucla.edu](clink@oarc.ucla.edu)
 
 ## Assignments
 ### Due Thursday 4/22:
