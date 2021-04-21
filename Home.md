@@ -5,6 +5,6 @@ Here you can find assignments and lectures for class organized by week.
 
 You can find all the password protected recordings for the class here:
 
-https://cloud.albertmaps.com/s/EMqeLiP989tRY5f
+https://tinyurl.com/eb6pyw3k
 
 This wiki also provide extra information for the course, such as definitions and resources.
