@@ -45,12 +45,12 @@
 <details>
   <summary style="border: 2px solid blueviolet;"><strong>Week 4</strong></summary>
 
-  - [Materials](Week-4)
+  - [Materials](/Week-4)
     - [Lecture](./materials/AA191_S_W4_Lecture_4.pdf)
     - [Nina Kin- Lessons Learned in Building Tech For Good](https://docs.google.com/presentation/d/17qQyfPciNF09fCtEwmsR0uPNbs3RbDqts9StZQLXMfg/edit#slide=id.gcddf4fe401_0_237)
     - [Carolanne Link- Empowering Narratives: How Not to F@#$ It Up](https://docs.google.com/presentation/d/1jPcFWoSd7HCX6y9TwKmsyjbhD-CWNpKhJSH8Km6B34E/edit#slide=id.p)
   - [Assignments](Week-4-Assignments)
-    - [Lab Assignment #3](Group-Assignment-2)
+    - [Lab Assignment #3](Lab-Assignment-3)
     - [Group Assignment #2](Group-Assignment-2)
     - [Pre-Lab #4](Pre-Lab-4)
   - Extra Credit
