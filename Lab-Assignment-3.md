@@ -1,4 +1,4 @@
-## Lab Assignment #3 - JavaScript FUNctions
+# Your JavaScript FUNctions
 ### Due 4/22
 
 In this week's lab, we learned how functions are helpful for automating tasks. Functions also form the basis of the programming we will be doing. Your assignment this week is to create a map that will move to certain makers when a button is clicked. 
