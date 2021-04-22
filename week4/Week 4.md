@@ -8,7 +8,7 @@
 Recordings can now be found here: https://tinyurl.com/eb6pyw3k
 
 ## Lab
-- Meaningful Survey Design and APIs
+- [Meaningful Survey Design](Lab-4)
 
 ### Visiting Voices: Nina Kin
 ![./media/ninakin.png](./media/ninakin.png)
