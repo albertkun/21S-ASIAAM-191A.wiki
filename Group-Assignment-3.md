@@ -3,7 +3,7 @@
 
 Design a survey that will focus on the community voices for your project.
 
-You may also revise your memo.
+You may also revise your memo to ensure that you focus on specific community members or group.
 
 ## Submission:
 Submit your survey using this Google Form:
