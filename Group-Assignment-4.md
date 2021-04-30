@@ -22,7 +22,9 @@ Your diagram must address have these components:
 Feel free to get creative, but be sure to emphasis how your questions are related to the objective of the survey.
 
 See below for an example using [Draw.io](https://draw.io):
+
 ![](./media/ex_diagram.png)
+
 https://drive.google.com/file/d/12UbBhuXm28RAhgFo5nLiVZ9cmtzNecwi/view?usp=sharing
 
 ## Part 2: Simple wireframe
@@ -35,6 +37,7 @@ The wireframe must include the following:
 
 ![Example Wireframe](media/wireframe.png)
 More examples:
+
 https://docs.google.com/presentation/d/1famiX2lWNtsAk-o3_S48Ka7bImBAvRq3UXBKllDwMvw/edit#slide=id.p
 
 ## Submission
