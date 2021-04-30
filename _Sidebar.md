@@ -66,3 +66,14 @@
   - Extra Credit
     - [Extra Thinking Cap #1](https://github.com/albertkun/21S-ASIAAM-191A/discussions/122)
 </details>
+<details>
+  <summary><strong>Week 6</strong></summary>
+
+  - Assignments
+    - [Thinking Cap #5](https://github.com/albertkun/21S-ASIAAM-191A/discussions/133)
+    - [Reading](Week-6-Readings)
+    - [Lab Assignment #4](Lab-Assignment-4)
+    - [Group Assignment #4](Group-Assignment-4)
+  - Extra Credit
+    - [Extra Reading](Extra-Credit-Reading-W5.md)
+</details>
