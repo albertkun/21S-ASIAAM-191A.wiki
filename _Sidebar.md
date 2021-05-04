@@ -74,6 +74,7 @@
     - [Reading](Week-6-Readings)
     - [Lab Assignment #4](Lab-Assignment-4)
     - [Group Assignment #4](Group-Assignment-4)
+    - [Pre-Lab](Pre-Lab-6)
   - Extra Credit
     - [Extra Reading](Extra-Credit-Reading-W5.md)
 </details>
