@@ -78,3 +78,11 @@
   - Extra Credit
     - [Extra Reading](Extra-Credit-Reading-W5.md)
 </details>
+<details>
+  <summary><strong>Week 7</strong></summary>
+
+  - Assignments
+    - [Thinking Cap #6](https://github.com/albertkun/21S-ASIAAM-191A/discussions/144)
+    - [Reading](https://github.com/albertkun/21S-ASIAAM-191A/blob/main/Week_6/Materials/Design_Justice.pdf)
+    - [Lab Assignment #5](Lab-Assignment-5)
+</details>
