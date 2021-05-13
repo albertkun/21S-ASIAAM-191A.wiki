@@ -90,8 +90,8 @@
   <summary><strong>Week 8</strong></summary>
 
   - Assignments
-    - [Thinking Cap #7](https://github.com/albertkun/21S-ASIAAM-191A/discussions/144)
+    - [Thinking Cap #7](https://github.com/albertkun/21S-ASIAAM-191A/discussions/145)
     - [Reading](https://github.com/albertkun/21S-ASIAAM-191A/blob/main/Week_7/Materials/DataJustice.pdf)
-    - [Lab Assignment #5](Lab-Assignment-6)
+    - [Lab Assignment #6](Lab-Assignment-6)
 
 </details>
