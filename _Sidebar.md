@@ -92,7 +92,7 @@
   - Assignments
     - [Thinking Cap #7](https://github.com/albertkun/21S-ASIAAM-191A/discussions/145)
     - [Reading](https://github.com/albertkun/21S-ASIAAM-191A/blob/main/Week_7/Materials/DataJustice.pdf)
-    - [Pre-Lab](Pre-Lab-8)
+    - [Pre-Lab](Pre-Lab-#8)
     - [Lab Assignment #6](Lab-Assignment-6)
 
 </details>
