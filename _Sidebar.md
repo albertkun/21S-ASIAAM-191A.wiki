@@ -95,4 +95,18 @@
     - [Pre-Lab](Pre-Lab-8)
     - [Lab Assignment #6](Lab-Assignment-6)
 
+
+
+</details>
+
+
+<details>
+  <summary><strong>Week 9</strong></summary>
+
+  - Assignments
+    - [In-class Thinking Cap](https://github.com/albertkun/21S-ASIAAM-191A/discussions/145)
+    - [Group Assignment #5](Group-Assignment-5)
+
+
+
 </details>
