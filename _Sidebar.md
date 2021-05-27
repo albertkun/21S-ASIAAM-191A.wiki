@@ -115,5 +115,10 @@
 
   - Assignments
     - [Final Thinking Cap](https://github.com/albertkun/21S-ASIAAM-191A/discussions/154)
+</details>
+<details>
+  <summary><strong>Finals Week</strong></summary>
+
+  - Assignments
     - [Final Group Assignment](Final-Group-Assignment)
 </details>
