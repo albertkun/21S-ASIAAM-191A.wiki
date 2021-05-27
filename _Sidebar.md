@@ -104,7 +104,7 @@
   <summary><strong>Week 9</strong></summary>
 
   - Assignments
-    - [In-class Thinking Cap](https://github.com/albertkun/21S-ASIAAM-191A/discussions/145)
+    - [In-class Thinking Cap](https://github.com/albertkun/21S-ASIAAM-191A/discussions/149)
     - [Group Assignment #5](Group-Assignment-5)
 
 
