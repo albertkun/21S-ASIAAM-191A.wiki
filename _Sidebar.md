@@ -110,3 +110,10 @@
 
 
 </details>
+<details>
+  <summary><strong>Week 10</strong></summary>
+
+  - Assignments
+    - [Final Thinking Cap](https://github.com/albertkun/21S-ASIAAM-191A/discussions/154)
+    - [Final Group Assignment](Final-Group-Assignment)
+</details>
